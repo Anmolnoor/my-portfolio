@@ -53,6 +53,19 @@ const timeline: TimelineEntry[] = [
     },
   },
   {
+    period: "May – Sep 2023",
+    location: "India",
+    role: "Frontend Engineer",
+    title: "Huddle01",
+    summary:
+      "Frontend Engineer (part-time and full-time) building real-time WebRTC video and audio interfaces.",
+    tags: ["TypeScript", "React", "Next.js", "WebRTC"],
+    link: {
+      label: "Huddle01",
+      href: "https://huddle01.com/",
+    },
+  },
+  {
     period: "Jan – Aug 2023",
     location: "Founder",
     role: "Full-Stack Platform",
@@ -68,15 +81,11 @@ const timeline: TimelineEntry[] = [
   {
     period: "2022",
     location: "India",
-    role: "Frontend Engineer & Hackathon",
-    title: "Huddle01 & Chain-Commerce (Solana Riptide)",
+    role: "Hackathon",
+    title: "Chain-Commerce (Solana Riptide)",
     summary:
-      "Frontend Engineer at Huddle01 (part-time & full-time) building real-time WebRTC video interfaces. In parallel, shipped Chain-Commerce for the Solana Riptide Hackathon — a 5-service Solana Pay prototype for zero-account QR checkout and reusable wallet-bound shipping identity.",
-    tags: ["TypeScript", "Next.js", "WebRTC", "Solana Pay", "Redux"],
-    link: {
-      label: "Huddle01",
-      href: "https://huddle01.com/",
-    },
+      "Built Chain-Commerce for the Solana Riptide Hackathon — a 5-service Solana Pay prototype for zero-account QR checkout and reusable wallet-bound shipping identity.",
+    tags: ["TypeScript", "Next.js", "Solana Pay", "Redux"],
   },
   {
     period: "2020 – 2021",

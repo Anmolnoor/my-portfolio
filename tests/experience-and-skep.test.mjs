@@ -31,6 +31,28 @@ test("experience timeline covers 2020-2026 milestones and is linked in TopNav", 
     );
   }
 
+  const huddleEntry = experience.match(
+    /\{\s*period:\s*"([^"]+)",[^{}]*title:\s*"Huddle01"/s
+  );
+  assert.ok(huddleEntry, "experience.tsx is missing a standalone Huddle01 entry");
+  assert.equal(huddleEntry[1], "May – Sep 2023");
+
+  const chainCommerceEntry = experience.match(
+    /\{\s*period:\s*"([^"]+)",[^{}]*title:\s*"Chain-Commerce \(Solana Riptide\)"[^{}]*\}/s
+  );
+  assert.ok(
+    chainCommerceEntry,
+    "experience.tsx is missing a standalone Chain-Commerce entry"
+  );
+  assert.equal(chainCommerceEntry[1], "2022");
+  assert.doesNotMatch(chainCommerceEntry[0], /Huddle01/i);
+
+  assert.ok(
+    experience.indexOf('title: "Huddle01"') <
+      experience.indexOf('title: "Chain-Commerce (Solana Riptide)"'),
+    "Huddle01 (May – Sep 2023) must appear before Chain-Commerce (2022)"
+  );
+
   const nav = await readFile(
     new URL("../src/components/header/TopNav.tsx", import.meta.url),
     "utf8"
