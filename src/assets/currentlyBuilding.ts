@@ -9,11 +9,11 @@ export interface CurrentlyBuildingItem {
 export const currentlyBuilding: CurrentlyBuildingItem[] = [
   {
     iconKey: "code",
-    label: "CURRENT FOCUS",
+    label: "PRIVATE PROJECT",
     title: "skep",
     description:
-      "A local-first supervisor for AI coding agents — sandboxed workers, independent re-verification, and human approval before changes land.",
-    link: "https://skep.anmolnoor.com",
+      "A local-first supervisor for AI coding agents — sandboxed workers, independent re-verification, and human approval before changes land. Current development is private (July 2026 launch story).",
+    link: "/blog/beekeeper-fcli-skep-journey",
   },
   {
     iconKey: "server",

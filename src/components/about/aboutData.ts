@@ -94,7 +94,7 @@ export const funFacts = [
 export const now = [
   {
     title: "skep",
-    note: "Building a local-first coding agent supervisor with sandboxed workers, independent verification, and approval gates.",
+    note: "Building a private, local-first coding agent supervisor with sandboxed workers, independent verification, and approval gates.",
   },
   {
     title: "Foundation CLI",
