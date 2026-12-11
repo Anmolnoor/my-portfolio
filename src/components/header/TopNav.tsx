@@ -13,6 +13,7 @@ import { cn } from "@/lib/utils";
 
 const navItems = [
   { label: "Projects", to: "/projects" },
+  { label: "Experience", to: "/experience" },
   { label: "Blog", to: "/blog" },
   { label: "About", to: "/about" },
   { label: "Resume", to: "/resume" },

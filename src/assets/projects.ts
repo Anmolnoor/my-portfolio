@@ -44,12 +44,12 @@ export interface Project {
 export const projects: Project[] = [
   {
     title: "skep",
-    tagline: "Governed AI coding agents",
+    tagline: "Governed AI coding agents · Private",
     description:
-      "A local-first supervisor for AI coding agents — sandboxed workers, independent re-verification, and human approval before anything lands. MIT, on PyPI.",
-    link: "https://skep.anmolnoor.com",
+      "A local-first supervisor for AI coding agents — sandboxed workers, independent re-verification, and human approval before anything lands. Originally launched open source in July 2026; current development is private.",
+    link: "/blog/beekeeper-fcli-skep-journey",
     iconKey: "server",
-    techTags: ["Python", "Agents", "Security"],
+    techTags: ["Python", "Agents", "Security", "Private"],
     featured: true,
   },
   {
