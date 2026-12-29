@@ -45,7 +45,7 @@ const AboutMe = () => {
                 Anmol Noor
               </p>
               <p className="text-sm text-muted-foreground">
-                I'm a software engineer and builder who loves turning ideas into
+                I'm a software developer and builder who loves turning ideas into
                 robust products. I enjoy full-stack development, distributed
                 systems, and developer tooling. Outside of code, you'll find me
                 tinkering with infrastructure, reading, or exploring new
