@@ -6,7 +6,7 @@ It's where I keep my projects, write about what I'm building, and document my ho
 
 ## About me
 
-I'm **Anmol Noor**, a software engineer and builder based in Vancouver, BC. I like
+I'm **Anmol Noor**, a software developer and builder based in Vancouver, BC. I like
 turning ideas into robust products and spend most of my time on full-stack
 development, distributed systems, and developer tooling. Outside of code you'll
 find me tinkering with self-hosted infrastructure, reading, or chasing down a new

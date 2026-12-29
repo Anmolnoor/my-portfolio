@@ -2,9 +2,9 @@
 
 export const profile = {
   name: "Anmol Noor",
-  role: "Software Engineer",
+  role: "Software Developer",
   avatar: "/anmol.jpg",
-  bio: "I'm a software engineer and builder who loves turning ideas into robust products. I enjoy full-stack development, distributed systems, and developer tooling. Outside of code, you'll find me tinkering with infrastructure, reading, or exploring new technologies.",
+  bio: "I'm a software developer and builder who loves turning ideas into robust products. I enjoy full-stack development, distributed systems, and developer tooling. Outside of code, you'll find me tinkering with infrastructure, reading, or exploring new technologies.",
   location: "Vancouver, BC, Canada",
   focus: "Software · Systems · AI Tools",
   experience: "5+ years",
